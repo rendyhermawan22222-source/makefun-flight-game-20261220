@@ -1,5 +1,7 @@
 # EMBERLINE AIRLIFT
 
+[![make.fun bounty](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200) [![rank](https://make.fun/badge/best-flight-game-20261220-1200/rendyhermawan22222-source/makefun-flight-game-20261220/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200) [![reward](https://make.fun/badge/best-flight-game-20261220-1200/rendyhermawan22222-source/makefun-flight-game-20261220/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+
 **18 sorties, 5 weather systems, 24 refits, 28 feats, 9 islands — a wildfire-and-medevac
 bush-pilot career over the Cinderfall Archipelago.**
 
